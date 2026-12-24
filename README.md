@@ -3,6 +3,8 @@
 Remote MCP server exposing Munchausen Lab agent services over Streamable HTTP.
 Live at: `https://munchausen-mcp.munlab.workers.dev/mcp`
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-munchausengrup-mcp-crypto-analytics-95e59af4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-munchausengrup-mcp-crypto-analytics-95e59af4)
+
 ## Tools
 
 | Tool | Price | Description |
